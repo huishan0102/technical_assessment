@@ -117,6 +117,11 @@ Attributes
   - Handles booking-related requests, including retrieving and creating bookings through the service layer.
 
 ---
+## Assumptions
+- A room can only be booked by one guest at a time.
+- A booking blocks the room for the entire date range.
+
+---
 ## Tech Stack
 - C# (.NET 10)
 - ASP.NET Core Web API
