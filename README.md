@@ -51,14 +51,14 @@ The application also seeds initial room data and runs on 'http://0.0.0.0:5275'.
 ## API Endpoints
 ### Rooms
 - **GET /rooms**
-Retrieve a list of all available rooms.
+  - Retrieve a list of all available rooms.
 
 ### Bookings
 - **GET /bookings**
-Retrieve a list of bookings.
+  - Retrieve a list of bookings.
 
 - **POST /bookings**
-Create a new booking. 
+  - Create a new booking. 
 
 ### Request Body Example
 {
@@ -72,7 +72,7 @@ Create a new booking.
 ## Design Decisions
 ### Models
 - **Booking**
-Represent guest booking details in the system.
+  - Represent guest booking details in the system.
 
 Attributes
 - ID (int): Unique identifier for each booking
@@ -82,7 +82,7 @@ Attributes
 - CheckOutDate (DateTime): Check out date of the guest
 
 - **Room**
-Represents details of a room in the system.
+  - Represents details of a room in the system.
 
 Attributes
 - ID (int): Unique identifier for each room
@@ -92,29 +92,29 @@ Attributes
 
 ### Database
 - **AppDbContext**
-Responsible for managing booking and room data through models, and interacting with the database by performing queries, updates, and data management operations using LINQ (Language Integrated Query).
+  - Responsible for managing booking and room data through models, and interacting with the database by performing queries, updates, and data management operations using LINQ (Language Integrated Query).
 
 ### Booking Request Data Transfer Objects (DTO)
 - CreateBookingRequest
-Defines how the structure of booking data will be sent over the system when creating a booking request.
+  - Defines how the structure of booking data will be sent over the system when creating a booking request.
 
 ### Services layer
-Encapsulates the application's business logic and follows a contract-based design using interface and implementations. It also uses Dependency Injection to provide required dependencies, such as the database context.
+  - Encapsulates the application's business logic and follows a contract-based design using interface and implementations. It also uses Dependency Injection to provide required dependencies, such as the database context.
 
 - **IBookingService**
-Defines the contract for booking-related operations.
+  - Defines the contract for booking-related operations.
 
 - **BookingService**
-Contains the actual business logic for handling booking processes.
+  - Contains the actual business logic for handling booking processes.
 
 ### Controllers
-Handle incoming HTTP requests and return appropriate responses, using asynchronous operations.
+  - Handle incoming HTTP requests and return appropriate responses, using asynchronous operations.
 
 - **RoomsController**
-Handles room-related requests, such as retrieving room data.
+  - Handles room-related requests, such as retrieving room data.
 
 - **BookingsController**
-Handles booking-related requests, including retrieving and creating bookings through the service layer.
+  - Handles booking-related requests, including retrieving and creating bookings through the service layer.
 
 ---
 ## Tech Stack
